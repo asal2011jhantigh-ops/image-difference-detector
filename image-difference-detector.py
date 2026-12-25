@@ -2,15 +2,14 @@ import matplotlib.pyplot as plt
 from PIL import Image
 import numpy as np
 
-
-image1 = Image.open(r"C:\Users\USER\Downloads\test1.jpeg")
+image1 = Image.open(r"path/to/your/image1.jpeg")
 array1 = np.array(image1)
 
-image2 = Image.open(r"C:\Users\USER\Downloads\test100.jpeg")
+image2 = Image.open(r"path/to/your/image2.jpeg")
 array2 = np.array(image2)
 
 if array1.shape != array2.shape:
-    print("اندازه دو تصویر یکسان نیست!")
+    print("The sizes of the two images are not the same.")
     exit()
 
 array2_new = array2.copy()
